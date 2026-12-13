@@ -1,0 +1,19 @@
+{
+  "name": "saqi-digital-hub-cloud-bot",
+  "version": "7.0.0",
+  "description": "24/7 Free Cloud WhatsApp Bot for Saqi Digital Hub (Render + MongoDB + UptimeRobot)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongodb": "^6.9.0",
+    "pino": "^9.5.0"
+  }
+}

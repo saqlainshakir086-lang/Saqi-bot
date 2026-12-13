@@ -1,2 +1,0 @@
-# Saqi-bot
-Bot
